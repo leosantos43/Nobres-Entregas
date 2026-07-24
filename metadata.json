@@ -1,0 +1,6 @@
+{
+  "name": "Nobres Entregas Flex",
+  "description": "Soluções logísticas inteligentes e entregas Flex para Mercado Livre, Shopee e Magalu na Grande São Paulo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
